@@ -1,0 +1,22 @@
+Feature,Importance
+cat__fuel_type_hybrid,0.5605185480319432
+num__engine_size,0.2595075582171279
+cat__fuel_type_petrol,0.08312996032708311
+cat__fuel_type_diesel,0.04919782950867093
+num__horsepower,0.04563364506211163
+num__mileage_km,0.0009782753129784216
+num__year,0.0003169239693381075
+cat__model_X5,0.00022494660099292417
+cat__model_X1,0.00010126976651286052
+cat__model_X7,9.51016426800466e-05
+cat__drivetrain_FWD,8.683891030402248e-05
+cat__model_5 Series,6.633155599033548e-05
+cat__model_Z4,4.8593258747139444e-05
+cat__drivetrain_RWD,3.4032921687908824e-05
+cat__model_3 Series,2.235776155854507e-05
+cat__model_7 Series,1.6165519254318154e-05
+cat__model_1 Series,8.804952837691763e-06
+cat__transmission_manual,7.2315630847511554e-06
+cat__model_X3,5.5851170961293736e-06
+cat__transmission_automatic,0.0
+cat__drivetrain_AWD,0.0
